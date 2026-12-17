@@ -1,4 +1,4 @@
-import { expect, test } from '@playwright/test';
+import { expect, test } from './fixtures';
 
 test('gallery detail page renders directly from its URL', async ({ page }) => {
 	await page.goto('./gallery/nl-forest');
